@@ -1,0 +1,310 @@
+BILLING AND REFUNDS GUIDE
+
+REFUND POLICY
+
+Standard Refund Processing:
+- Refunds are processed within 5-7 business days
+- Money will be credited to your original payment method
+- Email confirmation sent when refund is initiated
+- Second email sent when refund is completed
+
+How to Request a Refund:
+1. Log into your account
+2. Go to Account Settings > Billing
+3. Click "Request Refund" next to the transaction
+4. Select reason for refund
+5. Submit request
+6. You'll receive confirmation email within 24 hours
+
+Refund Eligibility:
+- Full refund: Within 30 days of purchase (no questions asked)
+- Partial refund: Within 60 days (prorated)
+- No refund: After 60 days (unless extenuating circumstances)
+- Subscription refunds: Prorated based on unused time
+
+REFUND TIMELINE BY PAYMENT METHOD:
+
+Credit Card: 5-7 business days
+Debit Card: 5-10 business days
+PayPal: 3-5 business days
+Bank Transfer: 7-10 business days
+UPI: 3-5 business days
+
+BILLING DISPUTES
+
+If you notice an incorrect charge:
+1. Go to Billing > Transaction History
+2. Click on the disputed transaction
+3. Click "Dispute Charge"
+4. Provide details and evidence
+5. Our team will review within 48 hours
+
+Common Billing Issues:
+
+Issue: Charged twice
+Solution: 
+- Check if both charges are from us
+- One might be a pre-authorization hold
+- Holds are released within 3-5 days
+- If actual double charge, contact support immediately
+
+Issue: Charged after cancellation
+Solution:
+- Check cancellation date vs billing date
+- Subscriptions renew on monthly anniversary
+- If cancelled mid-cycle, no refund for current month
+- If charged after cancellation date, full refund provided
+
+Issue: Wrong amount charged
+Solution:
+- Verify your current plan and pricing
+- Check for any add-ons or upgrades
+- Review billing history for plan changes
+- Contact support with invoice number
+
+Issue: Invoice not generated
+Solution:
+- Invoices are generated within 24 hours of payment
+- Check your email (including spam folder)
+- Download from Billing > Invoices section
+- Contact support to resend invoice
+
+INVOICES
+
+Accessing Invoices:
+1. Log into account
+2. Go to Billing > Invoices
+3. All invoices listed by date
+4. Click "Download PDF" for any invoice
+
+Invoice Details Include:
+- Invoice number
+- Date of issue
+- Billing period
+- Plan details
+- Amount charged
+- Payment method
+- Tax information
+- Company details
+
+For Tax Purposes:
+- GST/VAT included in invoice
+- Tax ID added automatically if provided in account settings
+- Need custom invoice format? Contact billing@example.com
+
+PAYMENT METHODS
+
+Accepted Payment Methods:
+- Credit Cards (Visa, MasterCard, Amex)
+- Debit Cards
+- PayPal
+- Bank Transfer (for annual plans)
+- UPI (India)
+- Google Pay
+- Apple Pay
+
+Adding Payment Method:
+1. Go to Billing > Payment Methods
+2. Click "Add Payment Method"
+3. Enter card/account details
+4. Click "Save"
+5. Set as default if desired
+
+Payment Failures:
+
+Common Reasons:
+- Insufficient funds
+- Expired card
+- Incorrect CVV
+- Bank declined transaction
+- Card limit exceeded
+- International transaction blocked
+
+Solutions:
+- Verify card details are correct
+- Check account balance
+- Contact your bank
+- Try alternate payment method
+- Update card expiry date
+
+SUBSCRIPTION MANAGEMENT
+
+Subscription Renewal:
+- Automatic renewal on monthly anniversary
+- Email reminder sent 3 days before renewal
+- Update payment method anytime
+- Cancel anytime (no penalty)
+
+Cancellation:
+1. Go to Account Settings > Subscription
+2. Click "Cancel Subscription"
+3. Select reason (optional)
+4. Confirm cancellation
+5. Service continues until end of billing period
+6. No charges after current period ends
+
+Subscription Pause:
+- Pause subscription for up to 3 months
+- No charges during pause period
+- Resume anytime
+- Available for annual plans only
+
+Plan Changes:
+Upgrade: Takes effect immediately, prorated charge
+Downgrade: Takes effect next billing cycle, no immediate charge
+
+BILLING HISTORY
+
+View Complete History:
+- Go to Billing > History
+- See all transactions
+- Filter by date, amount, or status
+- Download as CSV for records
+
+Transaction Status:
+- Paid: Successfully processed
+- Pending: Processing (wait 24 hours)
+- Failed: Payment declined (try again)
+- Refunded: Money returned
+- Disputed: Under review
+
+BILLING NOTIFICATIONS
+
+Email Notifications:
+- Payment successful
+- Payment failed
+- Upcoming renewal (3 days before)
+- Invoice generated
+- Refund processed
+- Payment method expiring soon
+
+Manage Notifications:
+1. Go to Settings > Notifications
+2. Toggle billing notifications on/off
+3. Choose email or SMS
+4. Save preferences
+
+AUTO-RENEWAL ISSUES
+
+If auto-renewal fails:
+- You have 7 day grace period
+- Email notification sent immediately
+- Update payment method
+- Retry payment manually
+- After 7 days, account suspended
+
+To prevent:
+- Keep payment method updated
+- Ensure sufficient funds
+- Check card expiry dates
+- Enable email notifications
+
+BILLING ADDRESS
+
+Update Billing Address:
+1. Go to Billing > Settings
+2. Click "Edit Billing Address"
+3. Enter new address
+4. Save changes
+5. Applies to future invoices
+
+Important for:
+- Tax calculations
+- Invoice generation
+- Payment processing
+- Legal compliance
+
+BUSINESS/ENTERPRISE BILLING
+
+For businesses:
+- Invoice payment terms (Net 30/60)
+- Purchase order support
+- Consolidated billing
+- Custom invoicing
+- Bulk discounts
+- Annual prepayment discounts
+
+Contact: enterprise@example.com
+
+TAX INFORMATION
+
+Adding Tax ID:
+1. Go to Billing > Tax Settings
+2. Enter GST/VAT/Tax ID
+3. Upload certificate (if required)
+4. Save
+5. Tax ID appears on all future invoices
+
+Tax Exemption:
+- Upload exemption certificate
+- Verification within 48 hours
+- Once approved, no tax charged
+
+PAYMENT RECEIPTS
+
+Automatic Receipts:
+- Sent via email after each payment
+- Also available in Billing > Receipts
+- Download as PDF anytime
+
+Receipt includes:
+- Payment date and time
+- Amount paid
+- Payment method (last 4 digits)
+- Transaction ID
+- Service period covered
+
+BILLING SUPPORT
+
+Contact Methods:
+Email: billing@example.com
+Response time: 24 hours
+Priority support: Available for paid plans
+
+Common Questions:
+Hours: Monday-Friday, 9 AM - 6 PM
+Phone: +1-800-BILLING (toll-free)
+
+For urgent billing issues:
+Email: urgent-billing@example.com
+Response: Within 2 hours during business hours
+
+Include in Support Request:
+- Invoice number or transaction ID
+- Account email
+- Detailed description of issue
+- Screenshots if applicable
+- Expected vs actual amount
+
+CHARGEBACKS
+
+Before filing chargeback:
+- Contact our support first
+- Most issues resolved within 48 hours
+- Chargebacks affect account status
+- May result in service suspension
+
+If you've filed chargeback:
+- Account suspended pending investigation
+- Please contact us to resolve
+- We'll work with your bank
+- Resolution typically within 7-10 days
+
+CURRENCY AND EXCHANGE
+
+Default Currency: USD
+Other supported currencies:
+- EUR (Euro)
+- GBP (British Pound)
+- INR (Indian Rupee)
+- CAD (Canadian Dollar)
+
+Change Currency:
+- Set during account creation
+- Cannot change after first payment
+- For different currency, contact support
+
+Exchange rates:
+- Updated daily
+- Rate locked at time of transaction
+- No hidden fees

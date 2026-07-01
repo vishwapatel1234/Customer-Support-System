@@ -1,0 +1,460 @@
+PRICING PLANS AND INFORMATION
+
+OVERVIEW
+
+We offer flexible pricing plans to suit businesses of all sizes. All plans include core features with varying limits and additional capabilities.
+
+PLAN COMPARISON
+
+BASIC PLAN - $10/month or $100/year (Save 17%)
+Perfect for individuals and small teams
+
+Included:
+- Up to 5 team members
+- 1,000 support tickets per month
+- Basic reporting and analytics
+- Email support (24-hour response)
+- 10 GB storage
+- Standard security features
+- Mobile app access
+- Basic integrations (5 apps)
+- Knowledge base (up to 50 articles)
+- Custom branding (limited)
+
+Limitations:
+- No live chat support
+- No custom workflows
+- No API access
+- No priority support
+- No advanced analytics
+
+Best for:
+- Freelancers
+- Startups
+- Small businesses
+- Testing the platform
+- Basic support needs
+
+PRO PLAN - $25/month or $250/year (Save 17%)
+Ideal for growing businesses
+
+Everything in Basic, plus:
+- Up to 20 team members
+- Unlimited support tickets
+- Advanced reporting and analytics
+- Priority email support (4-hour response)
+- Live chat support
+- 50 GB storage
+- Advanced security (2FA, SSO)
+- Premium integrations (20 apps)
+- Custom workflows (5 workflows)
+- API access (10,000 calls/month)
+- Knowledge base (unlimited articles)
+- Full custom branding
+- Automation rules (10 rules)
+- SLA tracking
+- Customer satisfaction surveys
+
+Additional features:
+- Multi-language support (10 languages)
+- Time tracking
+- Ticket tagging and categorization
+- Internal notes
+- Canned responses (50 templates)
+- Round-robin ticket assignment
+- Business hours management
+
+Best for:
+- Growing companies
+- Customer-focused businesses
+- Teams needing automation
+- Companies requiring integrations
+- Multi-channel support
+
+ENTERPRISE PLAN - Custom pricing
+For large organizations with specific needs
+
+Everything in Pro, plus:
+- Unlimited team members
+- Unlimited storage
+- Dedicated account manager
+- Phone support (24/7)
+- Custom SLA agreements
+- On-premise deployment option
+- White-label solution
+- Advanced security (audit logs, compliance)
+- Unlimited API calls
+- Custom integrations
+- Unlimited workflows
+- Advanced automation
+- Custom reporting
+- Training and onboarding
+- Priority feature requests
+
+Additional enterprise features:
+- Single Sign-On (SSO) with SAML
+- Active Directory integration
+- Advanced permissions and roles
+- IP whitelisting
+- Custom data retention policies
+- Dedicated infrastructure
+- 99.99% uptime SLA
+- Quarterly business reviews
+- Beta access to new features
+
+Best for:
+- Large enterprises
+- Regulated industries
+- Complex requirements
+- Mission-critical operations
+- Custom compliance needs
+
+To get Enterprise pricing:
+Email: enterprise@example.com
+Phone: +1-800-ENTERPRISE
+Or schedule a demo: example.com/demo
+
+ADDITIONAL COSTS AND ADD-ONS
+
+Extra Storage:
+- $5 per 10 GB/month
+- Applies to Basic and Pro plans
+- Unlimited for Enterprise
+
+Extra Team Members:
+Basic plan: $2 per additional member/month
+Pro plan: $5 per additional member/month
+Enterprise: Included
+
+Extra API Calls:
+Pro plan: $10 per 10,000 additional calls/month
+Enterprise: Unlimited
+
+Priority Support Add-on:
+Basic plan: +$10/month for priority support
+Pro plan: Already included
+
+Custom Domain:
+$15 one-time setup fee
+All plans support custom domain
+
+Phone Support Add-on:
+Basic: +$20/month
+Pro: +$10/month
+Enterprise: Included
+
+PAYMENT OPTIONS
+
+Billing Frequency:
+- Monthly: Billed every month, cancel anytime
+- Annual: Pay upfront, save 17%
+- Biennial: Pay for 2 years, save 25% (Pro and Enterprise only)
+
+Accepted Payment Methods:
+- Credit Cards (Visa, MasterCard, Amex, Discover)
+- Debit Cards
+- PayPal
+- Bank Transfer (annual plans only)
+- Invoice (Enterprise only, Net 30/60 terms)
+- UPI (India)
+- Wire Transfer (international)
+
+Currency Options:
+- USD (US Dollar) - Default
+- EUR (Euro)
+- GBP (British Pound)
+- INR (Indian Rupee)
+- CAD (Canadian Dollar)
+- AUD (Australian Dollar)
+
+DISCOUNTS AND PROMOTIONS
+
+Annual Payment Discount:
+- Automatic 17% savings
+- Applied at checkout
+- Available for all plans
+
+Multi-Year Discount:
+- 2 years: 25% off
+- 3 years: 30% off
+- Available for Pro and Enterprise
+
+Nonprofit Discount:
+- 40% off any plan
+- Requires 501(c)(3) verification
+- Email: nonprofits@example.com
+
+Education Discount:
+- 50% off for schools and universities
+- Requires .edu email verification
+- Contact: education@example.com
+
+Startup Discount:
+- First year free (Basic plan)
+- Or 50% off Pro plan for 1 year
+- Must be < 2 years old
+- < $1M in funding
+- Apply: startups@example.com
+
+Student Discount:
+- Free Basic plan while enrolled
+- Requires valid .edu email
+- Verify via SheerID
+
+Military/First Responder:
+- 25% off any plan
+- Requires ID verification
+- Email: heroes@example.com
+
+Volume Discount:
+- 10+ licenses: 10% off
+- 50+ licenses: 20% off
+- 100+ licenses: 25% off
+- Contact sales for quote
+
+Referral Program:
+- Refer a friend
+- Both get $10 credit
+- Unlimited referrals
+- Credits apply to next invoice
+
+TRIAL AND MONEY-BACK GUARANTEE
+
+Free Trial:
+- 14 days free, no credit card required
+- Full Pro plan access during trial
+- Automatic downgrade to Basic after trial (not charged)
+- Or upgrade to paid plan anytime
+
+30-Day Money-Back Guarantee:
+- Full refund within 30 days
+- No questions asked
+- Cancel anytime
+- Prorated refund after 30 days
+
+PLAN CHANGES
+
+Upgrading:
+- Takes effect immediately
+- Prorated charge for remaining billing period
+- New features available instantly
+- Increased limits apply immediately
+
+Downgrading:
+- Takes effect at next billing cycle
+- Keep current features until then
+- No immediate charge
+- Data preserved (but may be inaccessible if over new limits)
+
+Cancellation:
+- Cancel anytime, no penalty
+- Service continues until end of billing period
+- Data retained for 30 days after cancellation
+- Reactivate anytime with data intact
+
+USAGE LIMITS
+
+What happens when you hit limits:
+
+Ticket Limit (Basic plan):
+- Soft limit: Warning at 80% usage
+- Hard limit: Cannot create new tickets
+- Existing tickets still accessible
+- Upgrade to remove limit
+
+Storage Limit:
+- Warning at 90% full
+- Cannot upload new files when full
+- Existing files remain accessible
+- Options: Delete old files, upgrade plan, buy more storage
+
+Team Member Limit:
+- Cannot add more members when limit reached
+- Existing members unaffected
+- Upgrade plan or pay for additional seats
+
+API Limit:
+- Requests throttled after limit
+- Status code 429 returned
+- Resets at start of next billing period
+- Upgrade or buy additional calls
+
+PRICING FAQ
+
+Q: Can I change plans anytime?
+A: Yes, upgrade or downgrade anytime. Upgrades are immediate with prorated billing. Downgrades take effect next billing cycle.
+
+Q: Is there a setup fee?
+A: No setup fees for any plan. Only optional custom domain setup ($15 one-time).
+
+Q: What if I go over my limits?
+A: You'll receive warnings. For some limits (like storage), you'll need to upgrade or reduce usage. For others (like tickets), you can buy add-ons or upgrade.
+
+Q: Can I pause my subscription?
+A: Enterprise plans can pause for up to 3 months. Basic and Pro plans require cancellation and reactivation.
+
+Q: Do you offer refunds?
+A: Yes, full refund within 30 days, no questions asked. After 30 days, prorated refunds based on unused time.
+
+Q: Is there a contract?
+A: No long-term contracts for Basic and Pro. Month-to-month, cancel anytime. Enterprise plans may have annual commitments but are negotiable.
+
+Q: Can I get a discount?
+A: Yes! We offer discounts for annual payment, nonprofits, education, startups, students, military, and bulk purchases.
+
+Q: What happens to my data if I cancel?
+A: Data is retained for 30 days. You can export it or reactivate your account. After 30 days, data is permanently deleted.
+
+Q: Can I export my data?
+A: Yes, all plans can export data anytime. Go to Settings > Data Export > Download CSV/JSON.
+
+Q: Do you offer custom pricing?
+A: Yes, for Enterprise plans. Contact our sales team to discuss your specific needs.
+
+Q: Is tax included in pricing?
+A: No, tax (GST/VAT) is calculated at checkout based on your location. Add your tax ID in billing settings for exemption.
+
+Q: Can I pay annually?
+A: Yes, annual payment saves you 17%. Biennial payment saves 25% (Pro and Enterprise only).
+
+Q: What if I need more than Enterprise offers?
+A: Contact our Enterprise sales team. We can create custom plans for unique requirements.
+
+Q: Do prices ever change?
+A: Rarely. If prices increase, existing customers keep their current rate for 12 months with advance notice.
+
+Q: Can I switch from monthly to annual?
+A: Yes! Contact support. We'll credit your remaining monthly period toward annual plan.
+
+Q: Is there a free plan?
+A: We offer a 14-day free trial with Pro features. Students get free Basic plan. Basic plan is very affordable at $10/month.
+
+COMPARISON WITH COMPETITORS
+
+Our Advantage:
+- No hidden fees
+- No per-agent pricing surprises
+- Generous limits
+- Easy to use
+- Quick setup (< 5 minutes)
+- Great customer support
+- Continuous feature updates
+
+Why choose us over others:
+- Competitor A: We're 30% cheaper for similar features
+- Competitor B: We include API access in Pro, they charge extra
+- Competitor C: We offer better support response times
+- Competitor D: No complicated tiered pricing
+
+ENTERPRISE PLAN DETAILS
+
+Custom Solutions Include:
+- Volume-based pricing
+- Dedicated infrastructure
+- Custom integrations
+- Compliance certifications (SOC 2, HIPAA, GDPR)
+- Advanced security features
+- Service Level Agreements (SLA)
+- Professional services and training
+- Dedicated success manager
+- 24/7 premium support
+
+Industries We Serve:
+- Healthcare (HIPAA compliant)
+- Financial Services (SOC 2 Type II)
+- E-commerce
+- SaaS companies
+- Education
+- Government
+- Retail
+- Technology
+
+Request Enterprise Quote:
+1. Fill out form: example.com/enterprise
+2. Schedule demo call
+3. Discuss requirements
+4. Receive custom proposal
+5. Contract negotiation
+6. Onboarding and training
+
+PAYMENT SECURITY
+
+Your payment information is secure:
+- PCI DSS Level 1 compliant
+- 256-bit SSL encryption
+- No card details stored on our servers
+- Processed via Stripe (industry leader)
+- 3D Secure authentication
+- Fraud detection
+
+INVOICE AND RECEIPTS
+
+Invoices:
+- Automatically generated
+- Emailed immediately after payment
+- Available in account dashboard
+- Downloadable as PDF
+- Include all tax information
+- Custom invoice format available (Enterprise)
+
+Company Information:
+- Add company name
+- Add tax ID/GST/VAT number
+- Add billing address
+- Appears on all invoices
+
+SUPPORT FOR BILLING QUESTIONS
+
+Email: billing@example.com
+Response time: 24 hours
+Phone: +1-800-BILLING
+Hours: Monday-Friday, 9 AM-6 PM EST
+
+For urgent billing issues:
+Email: urgent-billing@example.com
+Response: Within 2 hours during business hours
+
+SPECIAL OFFERS
+
+Current Promotions:
+Check our website for latest offers: example.com/offers
+
+Newsletter:
+Subscribe for exclusive discounts and early access to new features: example.com/newsletter
+
+Partner Program:
+Agency partners get 20% recurring commission: partners@example.com
+
+GETTING STARTED
+
+1. Choose Your Plan:
+Visit: example.com/pricing
+Compare features
+Select best fit
+
+2. Sign Up:
+Click "Start Free Trial" or "Subscribe"
+Enter email and create password
+No credit card needed for trial
+
+3. Add Payment Method:
+After trial or immediately for paid plan
+All major cards accepted
+Secure payment processing
+
+4. Set Up Your Account:
+Add team members
+Import existing data
+Customize settings
+Add integrations
+
+5. Go Live:
+Start handling tickets
+Set up knowledge base
+Configure automation
+
+Need help choosing?
+Chat with sales: example.com/chat
+Schedule demo: example.com/demo
+Email: sales@example.com
+Phone: +1-800-SALES

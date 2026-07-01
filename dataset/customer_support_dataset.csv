@@ -1,0 +1,568 @@
+text,intent
+forgot my password,password_reset
+can't login to my account,password_reset
+reset my account please,password_reset
+locked out of account,password_reset
+need password reset,password_reset
+unable to sign in,password_reset
+forgot login credentials,password_reset
+password not working,password_reset
+need to reset pwd,password_reset
+account access problem,password_reset
+I forgot my password help,password_reset
+how do I reset my password,password_reset
+password reset link not working,password_reset
+didn't receive password reset email,password_reset
+my password expired,password_reset
+need new password,password_reset
+can't remember my password,password_reset
+account locked after failed attempts,password_reset
+reset password not working,password_reset
+how to change my password,password_reset
+want to reset my login,password_reset
+password recovery needed,password_reset
+lost access to my account,password_reset
+need help resetting password,password_reset
+forgot password what to do,password_reset
+password reset email not received,password_reset
+account locked need reset,password_reset
+help me reset my password,password_reset
+can't get into my account,password_reset
+password issue need help,password_reset
+my account is locked,password_reset
+how do I recover my password,password_reset
+need password change,password_reset
+forgot my login details,password_reset
+password not accepted,password_reset
+can't access account,password_reset
+locked out help,password_reset
+password expired need new one,password_reset
+reset my login credentials,password_reset
+how to get new password,password_reset
+account access denied,password_reset
+I need a password reset link,password_reset
+can you reset my password,password_reset
+password won't work,password_reset
+forgot account password,password_reset
+need to change password,password_reset
+my password doesn't work,password_reset
+help with password reset,password_reset
+can't login forgot password,password_reset
+account locked out,password_reset
+refund not received,billing
+payment deducted twice,billing
+invoice not generated,billing
+charged extra amount,billing
+wrong billing amount,billing
+billing not updated,billing
+subscription cancelled but charged,billing
+refund status check,billing
+incorrect invoice amount,billing
+card payment failed,billing
+upi payment failed,billing
+need payment receipt,billing
+billing history missing,billing
+auto renewal issue,billing
+unexpected charge on card,billing
+payment pending status,billing
+refund still not received,billing
+billing address change needed,billing
+tax invoice needed,billing
+charged after cancellation,billing
+I want my money back,billing
+double payment issue,billing
+refund processing time,billing
+payment not going through,billing
+billing error on account,billing
+invoice amount wrong,billing
+need refund urgently,billing
+payment failure issue,billing
+subscription charged incorrectly,billing
+can't see my invoices,billing
+billing details incorrect,billing
+overcharged on subscription,billing
+refund policy information,billing
+payment declined why,billing
+billing cycle question,billing
+invoice download not working,billing
+payment method not working,billing
+charged but service not active,billing
+need billing support,billing
+payment confirmation not received,billing
+how to get refund,billing
+billing issue help,billing
+my card was charged wrong,billing
+subscription fee wrong,billing
+invoice not showing up,billing
+payment went through twice,billing
+want to dispute charge,billing
+billing problem need help,billing
+refund request status,billing
+payment error message,billing
+invoice missing from account,billing
+app not loading,technical_issue
+dashboard is frozen,technical_issue
+error 502 showing,technical_issue
+server error message,technical_issue
+page keeps crashing,technical_issue
+can't access dashboard,technical_issue
+app keeps closing,technical_issue
+website not responding,technical_issue
+loading screen stuck,technical_issue
+system error occurred,technical_issue
+application crashed,technical_issue
+dashboard not loading,technical_issue
+getting error 500,technical_issue
+page won't load,technical_issue
+app freezes constantly,technical_issue
+technical problem need help,technical_issue
+system is down,technical_issue
+can't open the app,technical_issue
+error code 502,technical_issue
+dashboard blank screen,technical_issue
+app not working properly,technical_issue
+website keeps timing out,technical_issue
+getting server error,technical_issue
+page loading forever,technical_issue
+system not responding,technical_issue
+app crashes on startup,technical_issue
+error message on screen,technical_issue
+can't load my dashboard,technical_issue
+technical issue with app,technical_issue
+website down or not working,technical_issue
+app won't open,technical_issue
+dashboard error message,technical_issue
+system keeps freezing,technical_issue
+page stuck on loading,technical_issue
+getting bad gateway error,technical_issue
+app crashes frequently,technical_issue
+can't use the system,technical_issue
+technical error occurred,technical_issue
+website not accessible,technical_issue
+app performance very slow,technical_issue
+dashboard won't refresh,technical_issue
+system malfunction,technical_issue
+page not loading properly,technical_issue
+getting connection error,technical_issue
+app glitching badly,technical_issue
+technical support needed,technical_issue
+system unavailable,technical_issue
+error on opening app,technical_issue
+dashboard completely frozen,technical_issue
+can't get past loading screen,technical_issue
+how much does it cost,pricing
+what are your pricing plans,pricing
+pricing information needed,pricing
+plan costs details,pricing
+subscription price,pricing
+how much is pro plan,pricing
+pricing details please,pricing
+cost of basic plan,pricing
+what's the monthly fee,pricing
+enterprise pricing info,pricing
+plan comparison needed,pricing
+how much do you charge,pricing
+subscription fees,pricing
+pricing page not clear,pricing
+cost breakdown needed,pricing
+what plans are available,pricing
+monthly subscription cost,pricing
+pricing tiers information,pricing
+how much for yearly plan,pricing
+plan upgrade cost,pricing
+what's included in pricing,pricing
+basic vs pro pricing,pricing
+enterprise plan cost,pricing
+pricing structure details,pricing
+subscription options,pricing
+how much is premium,pricing
+plan pricing comparison,pricing
+what do I pay monthly,pricing
+pricing and features,pricing
+cost of all plans,pricing
+annual pricing details,pricing
+what's the cheapest plan,pricing
+subscription pricing help,pricing
+plan cost information,pricing
+how much to upgrade,pricing
+pricing FAQ,pricing
+monthly vs yearly cost,pricing
+what's in each plan,pricing
+subscription price list,pricing
+cost per month,pricing
+plan features and pricing,pricing
+how much is standard plan,pricing
+pricing options available,pricing
+what are the costs,pricing
+plan rates information,pricing
+how much does premium cost,pricing
+subscription fee details,pricing
+pricing breakdown needed,pricing
+cost for enterprise,pricing
+what's your pricing model,pricing
+hello,general
+hi there,general
+hey,general
+good morning,general
+good afternoon,general
+how are you,general
+thanks for your help,general
+thank you,general
+that's helpful,general
+appreciate it,general
+okay thanks,general
+got it,general
+understood,general
+makes sense,general
+perfect,general
+great,general
+awesome,general
+excellent,general
+bye,general
+goodbye,general
+see you,general
+have a nice day,general
+can you help me,general
+I need assistance,general
+need some help,general
+what can you do,general
+how does this work,general
+tell me more,general
+I have a question,general
+quick question,general
+one more thing,general
+also wanted to ask,general
+by the way,general
+just checking,general
+wanted to know,general
+can I ask something,general
+tell me about your service,general
+what is this platform,general
+how to use this,general
+getting started guide,general
+documentation link,general
+support hours,general
+contact information,general
+who are you,general
+what do you do,general
+can you assist,general
+I need information,general
+where can I find help,general
+support email address,general
+how to contact support,general
+working hours,general
+I can't reset my password,password_reset
+password reset isn't working,password_reset
+didn't get reset email,password_reset
+reset link expired,password_reset
+can't change my password,password_reset
+password recovery failed,password_reset
+account locked need help,password_reset
+reset password button not working,password_reset
+forgot password link broken,password_reset
+can't recover my account,password_reset
+still charged after cancellation,billing
+didn't receive my refund,billing
+invoice shows wrong amount,billing
+payment failed but money deducted,billing
+subscription not cancelled,billing
+auto renewal charged me,billing
+can't download invoice,billing
+billing statement incorrect,billing
+payment went through but no service,billing
+charged more than expected,billing
+server not responding,technical_issue
+app won't start,technical_issue
+getting timeout error,technical_issue
+dashboard completely broken,technical_issue
+system error 503,technical_issue
+can't log into dashboard,technical_issue
+application not working,technical_issue
+page shows error,technical_issue
+website keeps crashing,technical_issue
+app stops working,technical_issue
+what's the cost of basic,pricing
+how much for business plan,pricing
+yearly subscription price,pricing
+compare pricing plans,pricing
+what's included in pro,pricing
+pricing for teams,pricing
+student discount pricing,pricing
+nonprofit pricing,pricing
+custom pricing needed,pricing
+plan upgrade pricing,pricing
+thanks a lot,general
+appreciate your help,general
+that works,general
+ok got it,general
+will try that,general
+thanks for info,general
+very helpful,general
+perfect thanks,general
+great help,general
+understood thanks,general
+password reset steps,password_reset
+how long for password reset,password_reset
+password reset email missing,password_reset
+can't complete password reset,password_reset
+password reset not sent,password_reset
+forgot username and password,password_reset
+account recovery options,password_reset
+locked out for security,password_reset
+too many login attempts,password_reset
+account temporarily locked,password_reset
+refund timeline,billing
+partial refund possible,billing
+refund to different card,billing
+billing cycle dates,billing
+payment method update,billing
+invoice email not received,billing
+billing notification settings,billing
+payment plan options,billing
+subscription pause instead cancel,billing
+proration on plan change,billing
+slow loading times,technical_issue
+buttons not clicking,technical_issue
+features not working,technical_issue
+can't save changes,technical_issue
+form submission failing,technical_issue
+upload not working,technical_issue
+download failing,technical_issue
+search not working,technical_issue
+filters not applying,technical_issue
+sync issues,technical_issue
+free trial pricing,pricing
+volume discount pricing,pricing
+add-on pricing,pricing
+overage charges,pricing
+usage-based pricing,pricing
+white label pricing,pricing
+reseller pricing,pricing
+API pricing,pricing
+storage pricing,pricing
+bandwidth pricing,pricing
+nice talking to you,general
+have a great day,general
+catch you later,general
+talk soon,general
+until next time,general
+peace out,general
+cheers,general
+take care,general
+later,general
+ciao,general
+password complexity requirements,password_reset
+minimum password length,password_reset
+special characters required,password_reset
+password must include numbers,password_reset
+password strength checker,password_reset
+two factor auth setup,password_reset
+security questions setup,password_reset
+password manager compatible,password_reset
+biometric login option,password_reset
+sso login issues,password_reset
+credit card declined,billing
+alternative payment methods,billing
+paypal payment option,billing
+cryptocurrency payment,billing
+wire transfer option,billing
+invoice payment terms,billing
+net 30 payment terms,billing
+purchase order process,billing
+tax exemption certificate,billing
+vat number addition,billing
+connection timeout,technical_issue
+ssl certificate error,technical_issue
+cors error message,technical_issue
+api endpoint not responding,technical_issue
+websocket connection failed,technical_issue
+database connection error,technical_issue
+cdn not loading,technical_issue
+third party integration broken,technical_issue
+webhook not firing,technical_issue
+cron job not running,technical_issue
+enterprise custom quote,pricing
+government pricing,pricing
+academic institution pricing,pricing
+startup discount,pricing
+annual prepay discount,pricing
+multi year contract pricing,pricing
+commitment discount,pricing
+early bird pricing,pricing
+promotional pricing,pricing
+referral discount,pricing
+good bot,general
+helpful assistant,general
+you're great,general
+impressive,general
+well done,general
+nice job,general
+smart assistant,general
+efficient service,general
+quick response,general
+thank you so much,general
+reset password immediately,password_reset
+urgent password help,password_reset
+emergency account access,password_reset
+can't wait for email,password_reset
+password reset phone option,password_reset
+live chat password help,password_reset
+expedited password reset,password_reset
+immediate access needed,password_reset
+account locked critical,password_reset
+password help asap,password_reset
+refund urgently needed,billing
+billing emergency,billing
+overcharged significantly,billing
+fraud on my account,billing
+unauthorized charge,billing
+dispute transaction,billing
+chargeback initiated,billing
+billing investigation needed,billing
+escalate billing issue,billing
+billing manager contact,billing
+system completely down,technical_issue
+critical error,technical_issue
+production system down,technical_issue
+urgent technical help,technical_issue
+emergency system issue,technical_issue
+site offline completely,technical_issue
+major outage,technical_issue
+business critical issue,technical_issue
+sev 1 incident,technical_issue
+escalate to engineering,technical_issue
+need immediate pricing,pricing
+urgent quote needed,pricing
+time sensitive pricing,pricing
+quote expires when,pricing
+rush order pricing,pricing
+same day setup cost,pricing
+emergency support pricing,pricing
+priority onboarding cost,pricing
+white glove service pricing,pricing
+dedicated support pricing,pricing
+typing test,general
+are you real,general
+are you human,general
+bot or human,general
+who made you,general
+what's your name,general
+can you understand me,general
+do you speak hindi,general
+language support,general
+multilingual support,general
+my email for reset,password_reset
+phone number for reset,password_reset
+alternate email option,password_reset
+backup email not working,password_reset
+security code not received,password_reset
+sms verification failed,password_reset
+authenticator app lost,password_reset
+backup codes used up,password_reset
+account verified but locked,password_reset
+identity verification needed,password_reset
+receipt for tax purposes,billing
+expense report documentation,billing
+accounting department needs invoice,billing
+fiscal year end billing,billing
+consolidated billing,billing
+split payment option,billing
+installment plan available,billing
+deferred payment option,billing
+grace period for payment,billing
+late payment penalty,billing
+mobile app issues,technical_issue
+desktop app problems,technical_issue
+browser compatibility,technical_issue
+chrome not working,technical_issue
+firefox issues,technical_issue
+safari problems,technical_issue
+edge browser issues,technical_issue
+mobile responsive broken,technical_issue
+tablet view issues,technical_issue
+cross browser testing,technical_issue
+lifetime pricing,pricing
+one time payment,pricing
+perpetual license cost,pricing
+upgrade from legacy pricing,pricing
+grandfathered pricing,pricing
+price lock guarantee,pricing
+price increase notice,pricing
+beta pricing,pricing
+early adopter discount,pricing
+founding member pricing,pricing
+you saved me,general
+life saver,general
+exactly what I needed,general
+problem solved,general
+issue resolved,general
+all set now,general
+working now thanks,general
+fixed it,general
+that did it,general
+brilliant,general
+I forgot my passcode,password_reset
+need my passcode reset,password_reset
+passcode not working,password_reset
+reset my passcode please,password_reset
+can't remember passcode,password_reset
+passcode locked out,password_reset
+change my passcode,password_reset
+new passcode needed,password_reset
+passcode recovery,password_reset
+help with passcode,password_reset
+money not refunded yet,billing
+when will refund arrive,billing
+refund processing slow,billing
+refund to wrong account,billing
+refund amount incorrect,billing
+partial refund received,billing
+still waiting on refund,billing
+refund status unknown,billing
+promised refund missing,billing
+refund delay explanation,billing
+nothing loads,technical_issue
+blank white screen,technical_issue
+infinite loading spinner,technical_issue
+stuck on splash screen,technical_issue
+progress bar stuck,technical_issue
+app unresponsive,technical_issue
+no error message shown,technical_issue
+silent failure,technical_issue
+works on phone not desktop,technical_issue
+works on desktop not phone,technical_issue
+student plan cost,pricing
+teacher discount,pricing
+senior citizen discount,pricing
+military discount,pricing
+first responder discount,pricing
+healthcare worker discount,pricing
+developer discount,pricing
+open source discount,pricing
+charity discount,pricing
+community pricing,pricing
+you rock,general
+amazing service,general
+top notch,general
+five stars,general
+highly recommend,general
+best support ever,general
+super helpful,general
+couldn't be better,general
+exceeded expectations,general
+very satisfied,general
+I want my reset password,password_reset
+give me reset password,password_reset
+send reset password,password_reset
+email me reset link,password_reset
+I need password reset now,password_reset
+reset password right away,password_reset
+help me get new password,password_reset
+provide password reset,password_reset
+password reset assistance,password_reset
+guide me through password reset,password_reset
+show me how to reset password,password_reset
+walk me through password reset,password_reset
+password reset tutorial,password_reset
+password reset instructions,password_reset
+how do I reset my password step by step,password_reset

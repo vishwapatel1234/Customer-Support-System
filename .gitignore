@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.agents/
+.system_generated/
+server.log
+backend/server.log
+backend/error_log.txt
+error_log.txt
