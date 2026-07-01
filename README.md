@@ -56,9 +56,7 @@ customer-support-system/
 
 - Python 3.8+
 - Redis (optional, for caching)
-- API Keys:
-  - Gemini API: https://makersuite.google.com/app/apikey
-  - OpenRouter: https://openrouter.ai/keys
+
 
 ### 2. Installation
 

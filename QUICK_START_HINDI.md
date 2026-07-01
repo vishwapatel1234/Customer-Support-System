@@ -4,17 +4,7 @@
 
 ### 1. API Keys Lekar Aao
 
-**Gemini API Key** (Free):
-- Website: https://makersuite.google.com/app/apikey
-- Google account se login karo
-- "Create API Key" click karo
-- Key copy karo
-
-**OpenRouter API Keys** (Free $1 credit):
-- Website: https://openrouter.ai/keys
-- Account banao
-- "Create Key" click karo
-- Kam se kam 1 key copy karo (3 tak add kar sakte ho backup ke liye)
+Gemini aur OpenRouter API Keys ready rakhein.
 
 ### 2. Setup Karo (Ek Baar)
 
@@ -276,9 +266,7 @@ Badge: 🔵 RULE or 🟢 LLM
    - Different types ke queries try karo
    - Check karo responses consistent hain
 
-4. **Monitor API usage**:
-   - Gemini: https://makersuite.google.com
-   - OpenRouter: https://openrouter.ai
+4. **Monitor API usage** via respective consoles.
 
 ## 📞 Help Chahiye?
 
